@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ahrefs-keyword-research": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/test-claude-code/dist/index.js"
+      ],
+      "env": {
+        "AHREFS_API_KEY": "your_ahrefs_api_key_here",
+        "AHREFS_API_URL": "https://api.ahrefs.com/v3",
+        "CACHE_TTL_SECONDS": "3600",
+        "CACHE_ENABLED": "true",
+        "RATE_LIMIT_REQUESTS_PER_MINUTE": "60"
+      }
+    }
+  }
+}
