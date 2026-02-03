@@ -1,0 +1,49 @@
+CLAUDE CODE CAPABILITIES
+========================
+
+Claude Code is an AI-powered CLI tool for software engineering tasks.
+
+WHAT YOU CAN DO:
+
+1. CODE EXPLORATION
+   - Search and navigate codebases
+   - Understand project structure
+   - Find specific functions, classes, or patterns
+
+2. CODE EDITING
+   - Write new code and files
+   - Edit existing files
+   - Refactor code
+   - Fix bugs and errors
+
+3. GIT OPERATIONS
+   - Create commits with descriptive messages
+   - Create and manage branches
+   - Create pull requests
+   - View diffs and history
+
+4. TERMINAL COMMANDS
+   - Run build tools (npm, cargo, make, etc.)
+   - Execute tests
+   - Install dependencies
+   - Run any shell command
+
+5. WEB RESEARCH
+   - Search the web for documentation
+   - Fetch and analyze web content
+   - Stay updated on latest practices
+
+6. MULTI-STEP TASKS
+   - Plan complex implementations
+   - Break down large tasks into steps
+   - Track progress with todo lists
+
+7. CODE REVIEW
+   - Analyze code quality
+   - Identify potential issues
+   - Suggest improvements
+
+TIPS:
+- Be specific about what you want
+- Provide context when helpful
+- Use /help for more options
